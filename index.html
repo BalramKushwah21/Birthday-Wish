@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Birthday</title>
+  <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="sky" aria-hidden="true"></div>
+    <div id="balloons" aria-hidden="true"></div>
+  <div class="container">
+    <h1>Birthday Wishes!</h1>
+    <form id="nameForm">
+      <input id="nameInput" type="text" placeholder="Enter the person's name" required />
+      <button type="submit">Surprise Me</button>
+    </form>
+
+    <div id="result" class="hidden">
+      <div id="card" class="card">
+        <h2 id="cardTitle">Happy Birthday!</h2>
+        <p id="cardMessage">Wishing you a wonderful day.</p>
+        <div class="card-actions">
+          <button id="printBtn">Print / Save</button>
+            <button id="againBtn" class="secondary">Celebrate Again</button>
+          <button id="openGiftBtn" class="accent">Open Gift</button>
+        </div>
+      </div>
+      
+      <!-- Surprise Gift Modal -->
+      <div id="giftModal" class="gift-modal hidden" role="dialog" aria-modal="true" aria-labelledby="giftTitle">
+        <div class="gift-header">
+          <div id="giftIcon" class="gift-icon">🎀</div>
+          <h3 id="giftTitle">A Little Gift for You</h3>
+        </div>
+        <div class="gift-body">
+          <p id="giftMessage">Here's a special thought...</p>
+        </div>
+        <div class="gift-actions">
+          <button id="closeGift" class="secondary">Close</button>
+        </div>
+      </div>
+      <div id="cake" class="cake hidden">
+        <div class="tier tier-1"></div>
+        <div class="tier tier-2"></div>
+        <div class="candles">🎂</div>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="confettiCanvas"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
