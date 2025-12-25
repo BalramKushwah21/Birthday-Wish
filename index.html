@@ -1,20 +1,27 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Happy Birthday</title>
   <link rel="stylesheet" href="styles.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
+
 <body>
-    <div class="sky" aria-hidden="true"></div>
-    <div id="balloons" aria-hidden="true"></div>
+  <div class="sky" aria-hidden="true"></div>
+  <div id="balloons" aria-hidden="true"></div>
   <div class="container">
     <h1>Birthday Wishes!</h1>
-    <form id="nameForm">
-      <input id="nameInput" type="text" placeholder="Enter the person's name" required />
-      <button type="submit">Surprise Me</button>
+    <form id="nameForm" class="name-form">
+      <div class="input-group">
+        <span class="input-icon" aria-hidden="true">🎈</span>
+        <input id="nameInput" type="text" placeholder="Enter your name" required />
+      </div>
+      <button type="submit" class="submit-cta">Surprise Me</button>
     </form>
 
     <div id="result" class="hidden">
@@ -22,12 +29,12 @@
         <h2 id="cardTitle">Happy Birthday!</h2>
         <p id="cardMessage">Wishing you a wonderful day.</p>
         <div class="card-actions">
-          <button id="printBtn">Print / Save</button>
-            <button id="againBtn" class="secondary">Celebrate Again</button>
+          <button id="printBtn">Print/Save</button>
+          <button id="againBtn" class="secondary">Celebrate Again</button>
           <button id="openGiftBtn" class="accent">Open Gift</button>
         </div>
       </div>
-      
+
       <!-- Surprise Gift Modal -->
       <div id="giftModal" class="gift-modal hidden" role="dialog" aria-modal="true" aria-labelledby="giftTitle">
         <div class="gift-header">
@@ -36,6 +43,7 @@
         </div>
         <div class="gift-body">
           <p id="giftMessage">Here's a special thought...</p>
+          <p id="giftMessageHindi" lang="hi">आपके जन्मदिन पर ढेर सारी खुशियाँ और सफलता की कामना।</p>
         </div>
         <div class="gift-actions">
           <button id="closeGift" class="secondary">Close</button>
@@ -50,6 +58,8 @@
   </div>
 
   <canvas id="confettiCanvas"></canvas>
+  <div class="presented-by" aria-hidden="true">Send by<span class="brand">BalDau</span></div>
   <script src="script.js"></script>
 </body>
+
 </html>
